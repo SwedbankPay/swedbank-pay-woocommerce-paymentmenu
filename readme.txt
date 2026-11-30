@@ -5,8 +5,8 @@ Requires at least: 5.3
 Tested up to: 7.1
 Requires PHP: 7.4
 WC requires at least: 5.5.1
-WC tested up to: 11.2.1
-Stable tag: 4.8.1
+WC tested up to: 11.3.1
+Stable tag: 4.9.0
 License: Apache License 2.0
 License URI: http://www.apache.org/licenses/LICENSE-2.0
 
@@ -95,6 +95,11 @@ You are now done with configuring our plugin.
 Please update to version 1.2.0.
 
 == Changelog ==
+= 2026.11.30    - version 4.9.0 =
+* Feature       - The Swedbank Pay payment methods in the checkout now show an icon after the title, in both the classic and the block checkout. The icon can be changed with the `swedbank_pay_payment_method_icon_url` filter.
+* Enhancement   - The requests sent to Swedbank Pay now include the WordPress, WooCommerce and plugin versions and the site URL. The User-Agent can be changed with the `swedbank_pay_user_agent` filter.
+* Enhancement   - General improvements.
+
 = 2026.11.02    - version 4.8.1 =
 * Enhancement   - The order notes added by the plugin now say what triggered them, such as a callback, the order received page or an action in the order admin, and how the order status changed. A note is also added when a payment notification is skipped, for example because the order is already paid.
 * Fix           - Fixed an issue where a cancelled order could be reopened and set to Processing by a late or repeated payment notification, which reduced the stock again and sent the customer another order confirmation. An order is no longer marked as paid when its payment has been cancelled, aborted, failed or reversed in Swedbank Pay.
