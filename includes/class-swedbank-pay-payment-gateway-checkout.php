@@ -427,7 +427,7 @@ class Swedbank_Pay_Payment_Gateway_Checkout extends WC_Payment_Gateway {
 				'title'       => __( 'Exclude Order Lines', 'swedbank-pay-payment-menu' ),
 				'type'        => 'checkbox',
 				'label'       => __( 'Exclude order lines from the payment request', 'swedbank-pay-payment-menu' ),
-				'description' => __( 'Enable this setting to prevent order line data from being sent.', 'swedbank-pay-payment-menu' ),
+				'description' => __( 'Enable this setting to prevent order line data from being sent to Swedbank Pay when a payment is created, updated, captured or refunded.', 'swedbank-pay-payment-menu' ),
 				'default'     => 'no',
 			),
 			'checkout_flow'               => array(

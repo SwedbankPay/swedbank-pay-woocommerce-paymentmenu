@@ -1490,6 +1490,9 @@ class Swedbank_Pay_Api {
 				)
 			);
 
+		// Cancel does not accept order items.
+		$transaction_data->offsetUnset( TransactionData::ORDER_ITEMS );
+
 		$transaction = new TransactionObject();
 		$transaction->setTransaction( $transaction_data );
 
