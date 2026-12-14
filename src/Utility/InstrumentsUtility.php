@@ -148,6 +148,11 @@ class InstrumentsUtility {
 				'instrument' => 'BankLink',
 				'name'       => __( 'Pay by bank', 'swedbank-pay-payment-menu' ),
 			),
+			// Was a derived instrument before, so the key must match get_derived_key( 'PaywerkBnpl' ).
+			'paywerk_bnpl'                     => array(
+				'instrument' => 'PaywerkBnpl',
+				'name'       => __( 'Pay later', 'swedbank-pay-payment-menu' ),
+			),
 		);
 	}
 

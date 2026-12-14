@@ -5,8 +5,8 @@ Requires at least: 5.3
 Tested up to: 7.1
 Requires PHP: 7.4
 WC requires at least: 5.5.1
-WC tested up to: 11.3.1
-Stable tag: 4.9.0
+WC tested up to: 11.3.2
+Stable tag: 4.9.1
 License: Apache License 2.0
 License URI: http://www.apache.org/licenses/LICENSE-2.0
 
@@ -95,6 +95,11 @@ You are now done with configuring our plugin.
 Please update to version 1.2.0.
 
 == Changelog ==
+= 2026.12.14    - version 4.9.1 =
+* Tweak         - The Payment Menu payment method is now always called "Swedbank Pay" in the classic and the block checkout, and therefore also in order emails, on the thank-you page and in My Account, followed by the payment instrument where it is known, for example "Swedbank Pay (Card)". The Title setting has been removed.
+* Tweak         - Invoice and Installment account now show the Swedbank Pay icon in the checkout, and PaywerkBnpl is titled "Pay later" with its own icon.
+* Fix           - The "Exclude Order Lines" setting now also applies to captures, refunds and Seamless Menu cart updates, not only to the creation of the payment, so these no longer fail when order lines do not pass Swedbank Pay's validation.
+
 = 2026.11.30    - version 4.9.0 =
 * Feature       - The Swedbank Pay payment methods in the checkout now show an icon after the title, in both the classic and the block checkout. The icon can be changed with the `swedbank_pay_payment_method_icon_url` filter.
 * Enhancement   - The requests sent to Swedbank Pay now include the WordPress, WooCommerce and plugin versions and the site URL. The User-Agent can be changed with the `swedbank_pay_user_agent` filter.

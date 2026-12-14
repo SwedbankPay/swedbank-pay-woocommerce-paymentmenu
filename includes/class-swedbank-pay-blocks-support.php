@@ -62,12 +62,12 @@ class Swedbank_Pay_Blocks_Support extends AbstractPaymentMethodType {
 			'proceed_to'  => sprintf(
 				/* translators: 1: title */
 				__( 'Proceed to %s', 'swedbank-pay-payment-menu' ),
-				$this->settings['title']
+				__( 'Swedbank Pay', 'swedbank-pay-payment-menu' )
 			),
 			'payment_via' => sprintf(
 				/* translators: 1: title */
 				__( 'Payment via %s', 'swedbank-pay-payment-menu' ),
-				$this->settings['title']
+				__( 'Swedbank Pay', 'swedbank-pay-payment-menu' )
 			),
 			'logo_src'    => CheckoutLabelUtility::get_icon_url( 'payex_checkout' ),
 		);
@@ -88,7 +88,7 @@ class Swedbank_Pay_Blocks_Support extends AbstractPaymentMethodType {
 	 */
 	public function get_payment_method_data() {
 		return array(
-			'title'       => $this->get_setting( 'title' ),
+			'title'       => __( 'Swedbank Pay', 'swedbank-pay-payment-menu' ),
 			'description' => $this->get_setting( 'description' ),
 			'supports'    => $this->get_supported_features(),
 		);

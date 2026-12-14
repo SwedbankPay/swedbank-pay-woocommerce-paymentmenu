@@ -8,7 +8,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Language-Team: Swedbank Pay\n"
 "Last-Translator: Swedbank Pay\n"
-"POT-Creation-Date: 2026-06-02 09:48+0000\n"
+"POT-Creation-Date: 2026-12-14 09:31+0000\n"
 "Report-Msgid-Bugs-To: https://github.com/SwedbankPay/swedbank-pay-woocommerce-paymentmenu/issues\n"
 "X-Poedit-Basepath: ..\n"
 "X-Poedit-KeywordsList: __;_e;_ex:1,2c;_n:1,2;_n_noop:1,2;_nx:1,2,4c;_nx_noop:1,2,3c;_x:1,2c;esc_attr__;esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c\n"
@@ -17,535 +17,606 @@ msgstr ""
 "X-Poedit-SourceCharset: UTF-8\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: swedbank-pay-payment-menu.php:108, swedbank-pay-payment-menu.php:118
+#: swedbank-pay-payment-menu.php:116, swedbank-pay-payment-menu.php:126
 msgid "Nope"
 msgstr ""
 
-#: swedbank-pay-payment-menu.php:247
+#: swedbank-pay-payment-menu.php:265
 msgid "WooCommerce is inactive or missing."
 msgstr ""
 
-#: swedbank-pay-payment-menu.php:251
+#: swedbank-pay-payment-menu.php:269
 msgid "WooCommerce plugin is inactive or missing. Please install and active it."
 msgstr ""
 
 #. translators: 1: plugin name
-#: swedbank-pay-payment-menu.php:255
+#: swedbank-pay-payment-menu.php:273
 msgid "%1$s will be deactivated."
 msgstr ""
 
-#: includes/class-swedbank-pay-admin.php:120
+#: includes/class-swedbank-pay-admin.php:116
 msgid "Swedbank Pay Payments Actions"
 msgstr ""
 
-#: includes/class-swedbank-pay-admin.php:237
+#: includes/class-swedbank-pay-admin.php:208
 msgid "Please wait..."
 msgstr ""
 
-#: includes/class-swedbank-pay-admin.php:274
+#: includes/class-swedbank-pay-admin.php:246
 msgid "Capture success."
 msgstr ""
 
-#: includes/class-swedbank-pay-admin.php:303
+#: includes/class-swedbank-pay-admin.php:275
 msgid "Cancel success."
 msgstr ""
 
-#: includes/class-swedbank-pay-admin.php:332
-msgid "Full refund."
-msgstr ""
-
-#: includes/class-swedbank-pay-admin.php:345
-msgid "Refund has been successful."
-msgstr ""
-
-#: includes/class-swedbank-pay-admin.php:521
+#: includes/class-swedbank-pay-admin.php:467
 msgid "Payment has been captured by order status change."
 msgstr ""
 
-#: includes/class-swedbank-pay-admin.php:536
+#: includes/class-swedbank-pay-admin.php:482
 msgid "Payment has been cancelled by order status change."
 msgstr ""
 
-#: includes/class-swedbank-pay-admin.php:555
+#: includes/class-swedbank-pay-admin.php:495
 msgid "Order status changed to refunded."
 msgstr ""
 
-#: includes/class-swedbank-pay-admin.php:563
+#: includes/class-swedbank-pay-admin.php:511
 msgid "Payment has been refunded by order status change."
 msgstr ""
 
 #. translators: %1$s is the old status, %2$s is the new status, %3$s is the error message.
-#: includes/class-swedbank-pay-admin.php:583
+#: includes/class-swedbank-pay-admin.php:531
 msgid "Order status change \"%1$s->%2$s\" action error: %3$s"
 msgstr ""
 
+#: includes/class-swedbank-pay-admin.php:541
+msgid "The refund could not be completed at Swedbank Pay."
+msgstr ""
+
+#. translators: 1: transaction type, 2: transaction ID, 3: payment order status.
+#: includes/class-swedbank-pay-api.php:811
+msgid "Payment was not completed. %1$s %2$s was skipped because the payment is %3$s in Swedbank Pay."
+msgstr ""
+
 #. translators: 1: transaction ID.
-#: includes/class-swedbank-pay-api.php:627
+#: includes/class-swedbank-pay-api.php:823
 msgid "Payment has been completed. Transaction: %s"
 msgstr ""
 
 #. translators: 1: transaction ID.
-#: includes/class-swedbank-pay-api.php:629
+#: includes/class-swedbank-pay-api.php:825
 msgid "Payment has been authorized. Transaction: %s"
 msgstr ""
 
 #. translators: 1: transaction ID.
-#: includes/class-swedbank-pay-api.php:631
+#: includes/class-swedbank-pay-api.php:827
 msgid "Payment has been verified. Transaction: %s"
 msgstr ""
 
+#. translators: 1: transaction type, 2: transaction ID, 3: reason.
+#: includes/class-swedbank-pay-api.php:839
+msgid "Payment was not completed. %1$s %2$s: %3$s Verify the payment in Swedbank Pay before processing the order."
+msgstr ""
+
+#: includes/class-swedbank-pay-api.php:852
+msgid "Not applied, the order is already paid."
+msgstr ""
+
 #. translators: 1: transaction ID, 2: transaction amount, 3: remaining amount.
-#: includes/class-swedbank-pay-api.php:675
+#: includes/class-swedbank-pay-api.php:893
 msgid "Payment has been partially captured: Transaction: %1$s. Amount: %2$s. Remaining amount: %3$s"
 msgstr ""
 
-#: includes/class-swedbank-pay-api.php:665
+#: includes/class-swedbank-pay-api.php:884
 msgid "Payment has been fully captured. Transaction: %1$s. Amount: %2$s"
 msgstr ""
 
 #. translators: 1: transaction ID.
-#: includes/class-swedbank-pay-api.php:689
+#: includes/class-swedbank-pay-api.php:909, includes/class-swedbank-pay-api.php:1557
 msgid "Payment has been cancelled. Transaction: %s"
 msgstr ""
 
+#. translators: 1: order number.
+#: includes/class-swedbank-pay-api.php:1053
+msgid "The payment already belongs to order #%s."
+msgstr ""
+
+#. translators: 1: order total.
+#: includes/class-swedbank-pay-api.php:1065
+msgid "A verification does not pay the order total %s."
+msgstr ""
+
+#. translators: 1: paid amount, 2: order total.
+#: includes/class-swedbank-pay-api.php:1088
+msgid "The paid amount %1$s does not match the order total %2$s."
+msgstr ""
+
+#. translators: 1: what triggered the transaction, e.g. "callback".
+#: includes/class-swedbank-pay-api.php:1109
+msgid "Source: %s"
+msgstr ""
+
+#. translators: 1: the paid transaction number the type was read from.
+#: includes/class-swedbank-pay-api.php:1114
+msgid "Transaction type read from paid transaction %s"
+msgstr ""
+
+#. translators: 1: order status.
+#: includes/class-swedbank-pay-api.php:1121
+msgid "Order status: %s"
+msgstr ""
+
+#. translators: 1: previous order status, 2: new order status.
+#: includes/class-swedbank-pay-api.php:1123
+msgid "Order status: %1$s → %2$s"
+msgstr ""
+
+#: includes/class-swedbank-pay-api.php:1137
+msgid "callback"
+msgstr ""
+
+#: includes/class-swedbank-pay-api.php:1138
+msgid "callback queue"
+msgstr ""
+
+#: includes/class-swedbank-pay-api.php:1139
+msgid "order received page"
+msgstr ""
+
+#: includes/class-swedbank-pay-api.php:1140
+msgid "order management"
+msgstr ""
+
+#: includes/class-swedbank-pay-api.php:1141
+msgid "reversal check"
+msgstr ""
+
+#: includes/class-swedbank-pay-api.php:1545
+msgid "The payment could not be cancelled. Please verify the payment status in Swedbank Pay."
+msgstr ""
+
+#: includes/class-swedbank-pay-api.php:1555
+msgid "Payment has been cancelled."
+msgstr ""
+
+#. translators: %s: the error reported while checking the reversal.
+#: includes/class-swedbank-pay-api.php:1889
+msgid "A refund on this order is awaiting confirmation from Swedbank Pay, and its status could not be verified: %s. Please try again in a moment."
+msgstr ""
+
+#: includes/class-swedbank-pay-api.php:1897
+msgid "A refund on this order is still awaiting confirmation from Swedbank Pay. Please wait until it has been confirmed before performing another action on the payment."
+msgstr ""
+
 #. translators: 1: title
 #. translators: 1: payment method title.
-#: includes/class-swedbank-pay-blocks-support.php:63, src/Gateways/SplitInstrumentBlockSupport.php:54
+#: includes/class-swedbank-pay-blocks-support.php:64, src/Gateways/SplitInstrumentBlockSupport.php:54
 msgid "Proceed to %s"
 msgstr ""
 
+#: includes/class-swedbank-pay-blocks-support.php:65, includes/class-swedbank-pay-blocks-support.php:70, includes/class-swedbank-pay-blocks-support.php:91, includes/class-swedbank-pay-payment-gateway-checkout.php:182, includes/class-swedbank-pay-payment-gateway-checkout.php:303
+msgid "Swedbank Pay"
+msgstr ""
+
 #. translators: 1: title
 #. translators: 1: payment method title.
-#: includes/class-swedbank-pay-blocks-support.php:68, src/Gateways/SplitInstrumentBlockSupport.php:56
+#: includes/class-swedbank-pay-blocks-support.php:69, src/Gateways/SplitInstrumentBlockSupport.php:56
 msgid "Payment via %s"
 msgstr ""
 
-#: includes/class-swedbank-pay-instant-capture.php:335, includes/functions.php:224, includes/functions.php:555
+#: includes/class-swedbank-pay-instant-capture.php:335, includes/functions.php:230, includes/functions.php:567
 msgid "Discount"
 msgstr ""
 
-#: includes/class-swedbank-pay-intl-tel.php:38, includes/class-swedbank-pay-intl-tel.php:39
+#: includes/class-swedbank-pay-intl-tel.php:83, includes/class-swedbank-pay-intl-tel.php:84
 msgid "Enable International Telephone Input"
 msgstr ""
 
-#: includes/class-swedbank-pay-intl-tel.php:41
+#: includes/class-swedbank-pay-intl-tel.php:86
 msgid "Improves phone field using International Telephone Input. A JavaScript plugin for entering and validating international telephone numbers. It adds a flag dropdown to any input, detects the user's country, displays a relevant placeholder and provides formatting/validation methods."
 msgstr ""
 
-#: includes/class-swedbank-pay-payment-actions.php:124
+#: includes/class-swedbank-pay-payment-actions.php:123
 msgid "Order captured through metabox action."
 msgstr ""
 
 #. translators: 1: transaction 2: state 3: reason
-#: includes/class-swedbank-pay-payment-actions.php:404
+#: includes/class-swedbank-pay-payment-actions.php:538
 msgid "Refund process has been executed from order admin. Transaction ID: %1$s. State: %2$s. Reason: %3$s"
 msgstr ""
 
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:128, includes/class-swedbank-pay-payment-gateway-checkout.php:500
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:148
 msgid "Swedbank Pay Payment Menu"
 msgstr ""
 
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:129
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:149
 msgid "Provides the Swedbank Pay Payment Menu for WooCommerce"
 msgstr ""
 
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:218
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:274
 msgid "Redirect Menu"
 msgstr ""
 
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:223
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:279
 msgid "Seamless Menu"
 msgstr ""
 
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:228, src/Gateways/SplitInstrumentGateway.php:63
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:280
+msgid "Overlay Menu"
+msgstr ""
+
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:285, src/Gateways/SplitInstrumentGateway.php:73
 msgid "Enable/Disable"
 msgstr ""
 
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:230
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:287
 msgid "Enable plugin"
 msgstr ""
 
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:234
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:291
 msgid "Test Mode"
 msgstr ""
 
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:236
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:293
 msgid "Enable Swedbank Pay Test Mode"
 msgstr ""
 
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:240, src/Gateways/SplitInstrumentGateway.php:69
-msgid "Title"
-msgstr ""
-
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:242, src/Gateways/SplitInstrumentGateway.php:71
-msgid "This controls the title which the user sees during checkout."
-msgstr ""
-
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:246, includes/class-swedbank-pay-payment-gateway-checkout.php:255
-msgid "Swedbank Pay"
-msgstr ""
-
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:249, src/Gateways/SplitInstrumentGateway.php:76
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:297, src/Gateways/SplitInstrumentGateway.php:86
 msgid "Description"
 msgstr ""
 
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:251
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:299
 msgid "Describe the methods available in your Checkout through Swedbank Pay. Example, “We accept transactions made with Cards (VISA, MasterCard) and Swish”."
 msgstr ""
 
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:258
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:306
 msgid "Payee Id"
 msgstr ""
 
 #. translators: 1: url
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:260
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:308
 msgid "Your Payee ID can be found in our Merchant-portal <a href=\"%1$s\" target=\"_blank\">here</a>"
 msgstr ""
 
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:267
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:315
 msgid "\"Payee Id\" field can't be empty."
 msgstr ""
 
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:274
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:322
 msgid "Access Token"
 msgstr ""
 
 #. translators: 1: url
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:276
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:324
 msgid "Your Access Token can be found in our Merchant-portal <a href=\"%1$s\" target=\"_blank\">here</a>"
 msgstr ""
 
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:283
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:331
 msgid "\"Access Token\" field can't be empty."
 msgstr ""
 
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:290
-msgid "Language"
-msgstr ""
-
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:293
-msgid "Danish"
-msgstr ""
-
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:294
-msgid "English"
-msgstr ""
-
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:295
-msgid "Estonian"
-msgstr ""
-
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:296
-msgid "Finnish"
-msgstr ""
-
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:297
-msgid "Lithuanian"
-msgstr ""
-
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:298
-msgid "Latvian"
-msgstr ""
-
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:299
-msgid "Norwegian"
-msgstr ""
-
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:300
-msgid "Swedish"
-msgstr ""
-
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:302
-msgid "Language of pages displayed by Swedbank Pay during payment."
-msgstr ""
-
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:309
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:338, includes/class-swedbank-pay-payment-gateway-checkout.php:361
 msgid "Subsite"
 msgstr ""
 
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:311
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:340, includes/class-swedbank-pay-payment-gateway-checkout.php:363
 msgid "Optional identifier for split settlement through Swedbank Pay, used to allocate payments to different business units under your Payee ID. Must be agreed with Swedbank Pay. Max 40 characters, alphanumeric."
 msgstr ""
 
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:320
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:349, includes/class-swedbank-pay-payment-gateway-checkout.php:372
 msgid "Subsite can only contain a maximum of 40 characters."
 msgstr ""
 
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:324
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:353, includes/class-swedbank-pay-payment-gateway-checkout.php:376
 msgid "Subsite can only contain letters and numbers."
 msgstr ""
 
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:332
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:384
 msgid "Instant Capture"
 msgstr ""
 
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:333
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:385
 msgid "Capture payment automatically depends on the product type. It's working when Auto Capture Intent is off."
 msgstr ""
 
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:337
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:389
 msgid "Virtual products"
 msgstr ""
 
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:338
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:390
 msgid "Physical  products"
 msgstr ""
 
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:339
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:391
 msgid "Fees"
 msgstr ""
 
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:345
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:397
 msgid "Terms & Conditions Url"
 msgstr ""
 
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:347
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:399
 msgid "Terms & Conditions Url. HTTPS is required."
 msgstr ""
 
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:351
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:403
 msgid "Logo Url"
 msgstr ""
 
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:353
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:405
 msgid "The URL that will be used for showing the customer logo. Must be a picture with maximum 50px height and 400px width. Require https."
 msgstr ""
 
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:361
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:413
 msgid "Logo Url should use https scheme."
 msgstr ""
 
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:359
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:411
 msgid "Logo Url is invalid."
 msgstr ""
 
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:369
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:421
 msgid "Automatic order status"
 msgstr ""
 
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:371
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:423
 msgid "Set order in completed status immediately after payment"
 msgstr ""
 
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:375
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:427
 msgid "Exclude Order Lines"
 msgstr ""
 
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:377
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:429
 msgid "Exclude order lines from the payment request"
 msgstr ""
 
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:378
-msgid "Enable this setting to prevent order line data from being sent."
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:430
+msgid "Enable this setting to prevent order line data from being sent to Swedbank Pay when a payment is created, updated, captured or refunded."
 msgstr ""
 
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:382
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:434
 msgid "Checkout Flow"
 msgstr ""
 
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:385
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:437
 msgid "Choose your preferred checkout flow. When using the Block Checkout, only Redirect Menu is supported currently."
 msgstr ""
 
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:393
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:445
 msgid "Order management"
 msgstr ""
 
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:397
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:449
 msgid "Capture on status change"
 msgstr ""
 
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:399
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:451
 msgid "Capture payment on order status change to Completed"
 msgstr ""
 
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:403
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:455
 msgid "Cancel on status change"
 msgstr ""
 
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:405
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:457
 msgid "Cancel payment on order status change to Cancelled"
 msgstr ""
 
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:410
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:461
+msgid "Refund on status change"
+msgstr ""
+
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:463
+msgid "Refund payment on order status change to Refunded"
+msgstr ""
+
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:468
 msgid "Separate Instruments"
 msgstr ""
 
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:416
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:474
 msgid "Enable separate instruments"
 msgstr ""
 
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:418
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:476
 msgid "Enable separate instruments/payment methods instead of payment menu"
 msgstr ""
 
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:419
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:477
 msgid "Ensure the instruments selected below are also active in the Swedbank Pay Merchant Portal. If a payment method is enabled here but not in your Swedbank Pay account, customers will encounter an error at checkout."
 msgstr ""
 
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:427
+#. translators: %s is the name of the payment method/instrument.
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:493
 msgid "Enable %s"
 msgstr ""
 
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:429
+#. translators: %s is the name of the payment method/instrument.
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:496
 msgid "Enable %s as a separate payment method"
 msgstr ""
 
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:458
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:497
+msgid "Not activated on your Swedbank Pay account. Contact Swedbank Pay to have it enabled."
+msgstr ""
+
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:528
 msgid "Advanced"
 msgstr ""
 
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:612
-msgid "Payment completed successfully. Transaction number will soon be updated through callback."
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:603
+msgid "Could not load the enhanced settings page. Showing the standard settings instead."
 msgstr ""
 
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:609
-msgid "Payment completed successfully."
-msgstr ""
-
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:601
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:747
 msgid "Order automatically captured after payment."
 msgstr ""
 
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:790
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:924
 msgid "Amount must be specified."
 msgstr ""
 
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:794
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:928
 msgid "Amount must be positive."
 msgstr ""
 
-#: includes/class-swedbank-pay-payment-gateway-checkout.php:902
+#: includes/class-swedbank-pay-payment-gateway-checkout.php:1042
 msgid "Order has been cancelled."
 msgstr ""
 
-#: includes/class-swedbank-pay-plugin.php:146, includes/class-swedbank-pay-plugin.php:155
+#: includes/class-swedbank-pay-plugin.php:174, includes/class-swedbank-pay-plugin.php:183
 msgid "Your installation of Swedbank Pay is not complete. If you installed this plugin directly from Github please refer to the readme.dev.txt file in the plugin."
 msgstr ""
 
-#: includes/class-swedbank-pay-plugin.php:172
+#: includes/class-swedbank-pay-plugin.php:200
 msgid "Settings"
 msgstr ""
 
-#: includes/class-swedbank-pay-plugin.php:176
+#: includes/class-swedbank-pay-plugin.php:204
 msgid "Support"
 msgstr ""
 
-#: includes/class-swedbank-pay-plugin.php:263
+#: includes/class-swedbank-pay-plugin.php:281
+msgid "Swedbank Pay: some enabled payment methods are not activated on your account."
+msgstr ""
+
+#. translators: %s: comma-separated list of instrument names
+#: includes/class-swedbank-pay-plugin.php:288
+msgid "The following separate instruments are enabled in the settings but not activated on your Swedbank Pay account, so they will not be offered at checkout: %s. Contact Swedbank Pay to have them enabled, or disable them in the settings."
+msgstr ""
+
+#: includes/class-swedbank-pay-plugin.php:325
 msgid "Upgrade finished."
 msgstr ""
 
 #. translators: 1: plugin name
-#: includes/class-swedbank-pay-plugin.php:276
+#: includes/class-swedbank-pay-plugin.php:338
 msgid "Warning! %1$s requires to update the database structure."
 msgstr ""
 
 #. translators: 1: start tag 2: end tag
-#: includes/class-swedbank-pay-plugin.php:286
+#: includes/class-swedbank-pay-plugin.php:348
 msgid "Please click %1$s here %2$s to start upgrade."
 msgstr ""
 
 #. translators: 1: plugin name
-#: includes/class-swedbank-pay-plugin.php:310
+#: includes/class-swedbank-pay-plugin.php:372
 msgid "Extension %s is missing."
 msgstr ""
 
-#: includes/class-swedbank-pay-plugin.php:318
+#: includes/class-swedbank-pay-plugin.php:380
 msgid "Required extensions are missing."
 msgstr ""
 
 #. translators: 1: plugin name
-#: includes/class-swedbank-pay-plugin.php:328
+#: includes/class-swedbank-pay-plugin.php:390
 msgid "%1$s requires that. Please configure PHP or contact the server administrator."
 msgstr ""
 
-#: includes/class-swedbank-pay-plugin.php:350
+#: includes/class-swedbank-pay-plugin.php:412
 msgid "Invalid value of \"Number of decimals\" detected."
 msgstr ""
 
 #. translators: 1: start tag 2: end tag
-#: includes/class-swedbank-pay-plugin.php:356
+#: includes/class-swedbank-pay-plugin.php:418
 msgid "\"Number of decimals\" is configured with zero value. It creates problems with rounding and checkout. Please change it to \"2\" on %1$sSettings page%2$s."
 msgstr ""
 
-#: includes/class-swedbank-pay-plugin.php:379
+#: includes/class-swedbank-pay-plugin.php:441
 msgid "Problems with plugin compatibility."
 msgstr ""
 
-#: includes/class-swedbank-pay-plugin.php:383
+#: includes/class-swedbank-pay-plugin.php:445
 msgid "We've detected that you've used an older version of the Swedbank Pay Checkout integration."
 msgstr ""
 
-#: includes/class-swedbank-pay-plugin.php:385
+#: includes/class-swedbank-pay-plugin.php:447
 msgid "Please disable \"Swedbank Pay Checkout\" plugin."
 msgstr ""
 
-#: includes/class-swedbank-pay-subscription.php:101
+#: includes/class-swedbank-pay-subscription.php:102
 msgid "The subscription was cancelled."
 msgstr ""
 
-#: includes/class-swedbank-pay-subscription.php:121
+#: includes/class-swedbank-pay-subscription.php:122
 msgid "The subscription has expired."
 msgstr ""
 
-#: includes/class-swedbank-pay-subscription.php:134
+#: includes/class-swedbank-pay-subscription.php:135
 msgid "Failed to process subscription renewal. No Swedbank Pay payment gateway found."
 msgstr ""
 
 #. translators: Error message.
-#: includes/class-swedbank-pay-subscription.php:144
+#: includes/class-swedbank-pay-subscription.php:145
 msgid "Failed to renew subscription. Reason: %s"
 msgstr ""
 
 #. translators: %s: subscription id
-#: includes/class-swedbank-pay-subscription.php:157
+#: includes/class-swedbank-pay-subscription.php:158
 msgid "Subscription renewal was made successfully via Swedbank Pay. Subscription token: %s"
 msgstr ""
 
 #. translators: %s: Unscheduled token.
 #. translators: %s: The WC order id.
-#: includes/class-swedbank-pay-subscription.php:243, includes/class-swedbank-pay-subscription.php:304
+#: includes/class-swedbank-pay-subscription.php:245, includes/class-swedbank-pay-subscription.php:307
 msgid "something went wrong. Check the plugin log for more information related to %s."
 msgstr ""
 
-#: includes/class-swedbank-pay-subscription.php:336
+#: includes/class-swedbank-pay-subscription.php:339
 msgid "The subscription may have been cancelled or changed payment method."
 msgstr ""
 
 #. translators: 1: Error message, 2: Unscheduled token.
-#: includes/class-swedbank-pay-subscription.php:372
+#: includes/class-swedbank-pay-subscription.php:375
 msgid "Failed to cancel subscription token. Reason: %1$s. Token: %2$s"
 msgstr ""
 
-#: includes/class-swedbank-pay-subscription.php:360
+#: includes/class-swedbank-pay-subscription.php:363
 msgid "Cancelled subscription token: %s"
 msgstr ""
 
 #. translators: 1: Unscheduled token.
-#: includes/class-swedbank-pay-subscription.php:431
+#: includes/class-swedbank-pay-subscription.php:434
 msgid "Recurring token: %s"
 msgstr ""
 
-#: includes/class-swedbank-pay-subscription.php:646
+#: includes/class-swedbank-pay-subscription.php:649
 msgid "The payment method was changed by the customer."
 msgstr ""
 
-#. translators: Error message.
-#: includes/class-swedbank-pay-subscription.php:650
-msgid "Failed to update payment method. Reason: %s"
-msgstr ""
-
 #. translators: 1: User's name, 2: Existing token, 3: New token.
-#: includes/class-swedbank-pay-subscription.php:804
+#: includes/class-swedbank-pay-subscription.php:806
 msgid "%1$s updated the subscription token from \"%2$s\" to \"%3$s\". Note: the previous token must be manually canceled if you do not intend to reuse it."
 msgstr ""
 
-#: includes/class-swedbank-pay-subscription.php:840
+#: includes/class-swedbank-pay-subscription.php:842
 msgid "Subscription token"
 msgstr ""
 
 #: includes/class-swedbank-pay-thankyou.php:111
 msgid "Please wait. We're checking the order status."
+msgstr ""
+
+#: src/AsyncReversal.php:174
+msgid "Swedbank Pay never confirmed whether the refund succeeded. Swedbank Pay blocks further refunds on the payment order while a reversal is unresolved, so the refund cannot be retried from WooCommerce. Please verify the refund with Swedbank Pay before taking any further action on this order."
+msgstr ""
+
+#. translators: %s: refund amount.
+#: src/AsyncReversal.php:203
+msgid "The refund of %s has been sent to Swedbank Pay and is awaiting confirmation."
+msgstr ""
+
+#. translators: %s: refund amount.
+#: src/AsyncReversal.php:454
+msgid "The refund of %s could not be completed by Swedbank Pay. No money has been returned to the customer. The order has been set to on hold so you can review it and try the refund again."
+msgstr ""
+
+#. translators: %s: the reason Swedbank Pay gave for rejecting the refund.
+#: src/AsyncReversal.php:463
+msgid "Reason given by Swedbank Pay: %s"
 msgstr ""
 
 #: src/OrderManagement.php:80
@@ -557,114 +628,150 @@ msgstr ""
 msgid "Payment has been captured. Transaction: %1$s. Amount: %2$s."
 msgstr ""
 
-#: src/CheckoutFlow/CheckoutFlow.php:75
+#: src/CheckoutFlow/CheckoutFlow.php:83
 msgid "Invalid order ID."
 msgstr ""
 
-#: src/CheckoutFlow/CheckoutFlow.php:163
+#: src/CheckoutFlow/CheckoutFlow.php:173
 msgid "There was an error processing your payment. Please try again."
 msgstr ""
 
-#: src/CheckoutFlow/InlineEmbedded.php:80
+#: src/CheckoutFlow/InlineEmbedded.php:86
 msgid "Failed to get the payment session URL."
 msgstr ""
 
-#: src/CheckoutFlow/InlineEmbedded.php:242, src/CheckoutFlow/Redirect.php:36
-msgid "The payment could not be initiated."
+#: src/CheckoutFlow/InlineEmbedded.php:357
+msgid "The payment session has expired. Please try again."
 msgstr ""
 
-#: src/CheckoutFlow/InlineEmbedded.php:281, src/CheckoutFlow/Redirect.php:78
+#: src/CheckoutFlow/InlineEmbedded.php:389, src/CheckoutFlow/Redirect.php:146
 msgid "The payment was successfully initiated."
 msgstr ""
 
-#: src/CheckoutFlow/InlineEmbedded.php:278, src/CheckoutFlow/Redirect.php:75
+#: src/CheckoutFlow/InlineEmbedded.php:386, src/CheckoutFlow/Redirect.php:143
 msgid "The order was successfully verified."
 msgstr ""
 
-#: src/CheckoutFlow/InlineEmbedded.php:304
+#: src/CheckoutFlow/InlineEmbedded.php:413
 msgid "An unknown error occurred during the payment process."
 msgstr ""
 
-#. translators: %s: order number.
-#: src/CheckoutFlow/Redirect.php:68
-msgid "The payment change could not be initiated. Please contact store, and provide them the order number %s for more information."
+#: src/CheckoutFlow/Overlay.php:45
+msgid "Close"
 msgstr ""
 
-#: src/Gateways/SplitInstrumentGateway.php:33
+#: src/CheckoutFlow/Overlay.php:46
+msgid "Swedbank Pay payment"
+msgstr ""
+
+#: src/CheckoutFlow/Redirect.php:120
+msgid "A payment for this order may still be in progress. Please wait a moment and try again."
+msgstr ""
+
+#: src/Gateways/SplitInstrumentGateway.php:40
 msgid "When creating a split instrument gateway, the ID cannot be empty."
 msgstr ""
 
 #. translators: %s the name of the payment method.
-#: src/Gateways/SplitInstrumentGateway.php:40
+#: src/Gateways/SplitInstrumentGateway.php:48
 msgid "Swedbank Pay - %s"
 msgstr ""
 
 #. translators: %s the description of the payment method.
-#: src/Gateways/SplitInstrumentGateway.php:42
+#: src/Gateways/SplitInstrumentGateway.php:50
 msgid "Take payments with %s via Swedbank Pay"
 msgstr ""
 
-#: src/Gateways/SplitInstrumentGateway.php:65
+#: src/Gateways/SplitInstrumentGateway.php:75
 msgid "Enable this payment method"
 msgstr ""
 
-#: src/Gateways/SplitInstrumentGateway.php:73
-msgid "Enter the title of the payment method to show in the checkout"
-msgstr ""
-
-#: src/Gateways/SplitInstrumentGateway.php:78
-msgid "This controls the description which the user sees during checkout."
+#: src/Gateways/SplitInstrumentGateway.php:79
+msgid "Title"
 msgstr ""
 
 #: src/Gateways/SplitInstrumentGateway.php:81
+msgid "This controls the title which the user sees during checkout."
+msgstr ""
+
+#: src/Gateways/SplitInstrumentGateway.php:83
+msgid "Enter the title of the payment method to show in the checkout"
+msgstr ""
+
+#: src/Gateways/SplitInstrumentGateway.php:88
+msgid "This controls the description which the user sees during checkout."
+msgstr ""
+
+#: src/Gateways/SplitInstrumentGateway.php:91
 msgid "Enter the description of the payment method to show in the checkout"
 msgstr ""
 
 #. translators: 1: order id
-#: src/Helpers/Cart.php:227, src/Helpers/Order.php:240
+#: src/Helpers/Cart.php:274, src/Helpers/Order.php:294
 msgid "Order #%1$s"
 msgstr ""
 
-#: src/Utility/InstrumentsUtility.php:19
+#: src/Utility/ErrorUtility.php:25
+msgid "Your phone number format is wrong. Please input with country code, for example like this +46707777777"
+msgstr ""
+
+#: src/Utility/ErrorUtility.php:40
+msgid "Street address can have a max length of 40 and only contain normal characters"
+msgstr ""
+
+#. translators: %s: order number.
+#: src/Utility/ErrorUtility.php:68
+msgid "Something went wrong. Please try again, or contact the store and provide the order number %s if the problem continues."
+msgstr ""
+
+#: src/Utility/ErrorUtility.php:73
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: src/Utility/InstrumentsUtility.php:95
 msgid "Card"
 msgstr ""
 
-#: src/Utility/InstrumentsUtility.php:37
+#: src/Utility/InstrumentsUtility.php:113
 msgid "Invoice"
 msgstr ""
 
-#: src/Utility/InstrumentsUtility.php:41
+#: src/Utility/InstrumentsUtility.php:117
 msgid "Swish"
 msgstr ""
 
-#: src/Utility/InstrumentsUtility.php:45
+#: src/Utility/InstrumentsUtility.php:121
 msgid "Installment account"
 msgstr ""
 
-#: src/Utility/InstrumentsUtility.php:49
+#: src/Utility/InstrumentsUtility.php:125
 msgid "Trustly (Bank transfer)"
 msgstr ""
 
-#: src/Utility/InstrumentsUtility.php:53
+#: src/Utility/InstrumentsUtility.php:129
 msgid "MobilePay"
 msgstr ""
 
-#: src/Utility/InstrumentsUtility.php:57
+#: src/Utility/InstrumentsUtility.php:133
 msgid "Apple Pay"
 msgstr ""
 
-#: src/Utility/InstrumentsUtility.php:61
+#: src/Utility/InstrumentsUtility.php:137
 msgid "Google Pay"
 msgstr ""
 
-#: src/Utility/InstrumentsUtility.php:65
+#: src/Utility/InstrumentsUtility.php:141
 msgid "Click to Pay"
 msgstr ""
 
-#: src/Utility/InstrumentsUtility.php:69
+#: src/Utility/InstrumentsUtility.php:145
 msgid "Vipps"
 msgstr ""
 
-#: src/Utility/InstrumentsUtility.php:73
+#: src/Utility/InstrumentsUtility.php:149
 msgid "Pay by bank"
+msgstr ""
+
+#: src/Utility/InstrumentsUtility.php:154
+msgid "Pay later"
 msgstr ""

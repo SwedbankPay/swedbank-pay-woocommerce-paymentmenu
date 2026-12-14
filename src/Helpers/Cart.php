@@ -389,8 +389,11 @@ class Cart extends PaymentDataHelper {
 					$items,
 					WC()->cart
 				)
-			)
-			->setOrderItems( $this->get_order_items() );
+			);
+
+		if ( ! $this->gateway->exclude_order_lines ) {
+			$payment_order->setOrderItems( $this->get_order_items() );
+		}
 
 		self::set_client_information( $payment_order ); // Set the client information.
 
@@ -431,14 +434,16 @@ class Cart extends PaymentDataHelper {
 	 * @return TransactionData
 	 */
 	public function get_transaction_data() {
-		$order_items = $this->get_order_items();
-		$items       = $this->get_formatted_items();
+		$items = $this->get_formatted_items();
 
 		$transaction_data = ( new TransactionData() )
 			->setAmount( $this->calculate_total_amount( $items ) )
 			->setVatAmount( $this->calculate_vat_amount( $items ) )
-			->setPayeeReference( self::get_payee_reference() )
-			->setOrderItems( $order_items );
+			->setPayeeReference( self::get_payee_reference() );
+
+		if ( ! $this->gateway->exclude_order_lines ) {
+			$transaction_data->setOrderItems( $this->get_order_items() );
+		}
 
 		/**
 		 * Filters the transaction data sent to Swedbank Pay.
