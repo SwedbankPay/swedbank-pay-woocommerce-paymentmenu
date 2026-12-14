@@ -7,7 +7,7 @@
 
     // Data
     const settings = window.wc.wcSettings.getPaymentMethodData( 'payex_checkout', {} );
-    const title = decodeEntities(settings.title) || 'Swedbank Pay Payments';
+    const title = decodeEntities(settings.title) || 'Swedbank Pay';
 
     const Content = () => {
         return decodeEntities( settings.description || '' );

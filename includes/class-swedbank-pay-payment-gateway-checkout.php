@@ -179,7 +179,7 @@ class Swedbank_Pay_Payment_Gateway_Checkout extends WC_Payment_Gateway {
 
 		// Define user set variables.
 		$this->enabled                      = $this->settings['enabled'] ?? 'yes';
-		$this->title                        = $this->settings['title'] ?? '';
+		$this->title                        = __( 'Swedbank Pay', 'swedbank-pay-payment-menu' );
 		$this->description                  = $this->settings['description'] ?? '';
 		$this->access_token                 = $this->settings['access_token'] ?? $this->access_token;
 		$this->payee_id                     = $this->settings['payee_id'] ?? $this->payee_id;
@@ -292,15 +292,6 @@ class Swedbank_Pay_Payment_Gateway_Checkout extends WC_Payment_Gateway {
 				'type'    => 'checkbox',
 				'label'   => __( 'Enable Swedbank Pay Test Mode', 'swedbank-pay-payment-menu' ),
 				'default' => $this->testmode,
-			),
-			'title'                       => array(
-				'title'       => __( 'Title', 'swedbank-pay-payment-menu' ),
-				'type'        => 'text',
-				'description' => __(
-					'This controls the title which the user sees during checkout.',
-					'swedbank-pay-payment-menu'
-				),
-				'default'     => __( 'Swedbank Pay', 'swedbank-pay-payment-menu' ),
 			),
 			'description'                 => array(
 				'title'       => __( 'Description', 'swedbank-pay-payment-menu' ),
@@ -582,9 +573,7 @@ class Swedbank_Pay_Payment_Gateway_Checkout extends WC_Payment_Gateway {
 	 * @return string
 	 */
 	public function get_title() {
-		$title = __( 'Swedbank Pay Payment Menu', 'swedbank-pay-payment-menu' );
-
-		return apply_filters( 'woocommerce_gateway_title', $title, $this->id ); // phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound
+		return apply_filters( 'woocommerce_gateway_title', $this->title, $this->id ); // phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound
 	}
 
 	/**
