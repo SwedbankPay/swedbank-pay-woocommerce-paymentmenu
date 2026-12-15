@@ -35,4 +35,4 @@ Swedbank Pay Payments Gateway for WooCommerce. Payment gateway allows to accept 
 * PHP 7.4 or greater is recommended
 * WooCommerce 5.5.1 or greater is recommended
 
-[opengraph-image]: https://repository-images.githubusercontent.com/211837771/f4583f00-53ed-11ea-907a-6d8016202c25
+[opengraph-image]: https://repository-images.githubusercontent.com/211837771/f4583f00-53ed-11ea-907a-6d8016202c25](https://ps.w.org/swedbank-pay-payment-menu/assets/banner-772x250.png?rev=3353912
